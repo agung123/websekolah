@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak — SMP Negeri Contoh</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav__brand">
+      <img src="assets/img/logo.png" alt="Logo SMP Negeri Contoh">
+      <div class="nav__brand-text">SMP Negeri Contoh<span>Kabupaten Contoh</span></div>
+    </a>
+    <button class="nav__toggle" aria-label="Buka menu">&#9776;</button>
+    <ul class="nav__links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="akademik.html">Akademik</a></li>
+      <li><a href="ppdb.html">PPDB</a></li>
+      <li><a href="berita.html">Berita</a></li>
+      <li><a href="galeri.html">Galeri</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li class="nav__cta"><a href="ppdb.html" class="btn btn--primary">Daftar Sekarang</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb">Beranda / Kontak</div>
+    <h1>Hubungi Kami</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container grid grid--2">
+    <div>
+      <span class="eyebrow">Informasi Kontak</span>
+      <h2 style="margin-bottom:20px;">Kami Siap Membantu</h2>
+      <div class="card" style="margin-bottom:16px;">
+        <h3>📍 Alamat</h3>
+        <p>Jl. Pendidikan No. 10, Sukaraja, Kabupaten Contoh, Jawa Barat</p>
+      </div>
+      <div class="card" style="margin-bottom:16px;">
+        <h3>📞 Telepon</h3>
+        <p>(022) 123-4567</p>
+      </div>
+      <div class="card" style="margin-bottom:16px;">
+        <h3>✉️ Email</h3>
+        <p>info@smpncontoh.sch.id</p>
+      </div>
+      <div class="card">
+        <h3>🕐 Jam Layanan</h3>
+        <p>Senin–Jumat, 07.00–15.00 WIB</p>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Kirim Pesan</span>
+      <h2 style="margin-bottom:20px;">Formulir Kontak</h2>
+      <form class="form">
+        <div class="form__row">
+          <label for="nama-kontak">Nama Lengkap</label>
+          <input type="text" id="nama-kontak" name="nama-kontak" required>
+        </div>
+        <div class="form__row">
+          <label for="email-kontak">Email</label>
+          <input type="email" id="email-kontak" name="email-kontak" required>
+        </div>
+        <div class="form__row">
+          <label for="subjek">Subjek</label>
+          <input type="text" id="subjek" name="subjek" required>
+        </div>
+        <div class="form__row">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">Kirim Pesan</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section--muted">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Lokasi</span>
+      <h2>Peta Lokasi Sekolah</h2>
+    </div>
+    <div style="border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);">
+      <iframe
+        src="https://www.google.com/maps?q=Sukaraja,+Jawa+Barat&output=embed"
+        width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+    <p style="font-size:0.85rem; color:var(--ink-soft); margin-top:10px;">Ganti tautan peta di atas dengan lokasi sekolah Bapak melalui Google Maps &rarr; Bagikan &rarr; Sematkan Peta.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="border-top:none; padding-top:0;">
+      <span>&copy; 2026 SMP Negeri Contoh. Seluruh hak cipta dilindungi.</span>
+      <a href="index.html" style="color:var(--gold);">← Kembali ke Beranda</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

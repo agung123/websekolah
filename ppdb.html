@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPDB — SMP Negeri Contoh</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav__brand">
+      <img src="assets/img/logo.png" alt="Logo SMP Negeri Contoh">
+      <div class="nav__brand-text">SMP Negeri Contoh<span>Kabupaten Contoh</span></div>
+    </a>
+    <button class="nav__toggle" aria-label="Buka menu">&#9776;</button>
+    <ul class="nav__links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="akademik.html">Akademik</a></li>
+      <li><a href="ppdb.html">PPDB</a></li>
+      <li><a href="berita.html">Berita</a></li>
+      <li><a href="galeri.html">Galeri</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li class="nav__cta"><a href="ppdb.html" class="btn btn--primary">Daftar Sekarang</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb">Beranda / PPDB</div>
+    <h1>Penerimaan Peserta Didik Baru 2026/2027</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container grid grid--2">
+    <div>
+      <span class="eyebrow">Jadwal Pendaftaran</span>
+      <h2 style="margin-bottom:24px;">Alur Seleksi PPDB</h2>
+      <div class="timeline">
+        <div class="timeline__item">
+          <span class="date">1–20 Juni 2026</span>
+          <h3>Pendaftaran Online</h3>
+          <p style="color:var(--ink-soft);">Calon siswa mengisi formulir pendaftaran secara online melalui website ini.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="date">22–24 Juni 2026</span>
+          <h3>Verifikasi Berkas</h3>
+          <p style="color:var(--ink-soft);">Panitia memverifikasi kelengkapan dan keabsahan dokumen pendaftar.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="date">26 Juni 2026</span>
+          <h3>Pengumuman Hasil Seleksi</h3>
+          <p style="color:var(--ink-soft);">Hasil seleksi diumumkan melalui website dan papan pengumuman sekolah.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="date">28–30 Juni 2026</span>
+          <h3>Daftar Ulang</h3>
+          <p style="color:var(--ink-soft);">Siswa yang dinyatakan lolos wajib melakukan daftar ulang di sekolah.</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Syarat Pendaftaran</span>
+      <h2 style="margin-bottom:24px;">Dokumen yang Diperlukan</h2>
+      <div class="card">
+        <ul style="list-style:disc; padding-left:20px; color:var(--ink-soft);">
+          <li style="margin-bottom:10px;">Fotokopi Akta Kelahiran</li>
+          <li style="margin-bottom:10px;">Fotokopi Kartu Keluarga</li>
+          <li style="margin-bottom:10px;">Ijazah/Surat Keterangan Lulus SD/MI</li>
+          <li style="margin-bottom:10px;">Pas foto berwarna 3x4 (2 lembar)</li>
+          <li style="margin-bottom:10px;">Nilai rapor kelas IV–VI SD/MI</li>
+          <li>Berkas prestasi (jika ada, bersifat opsional)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--muted">
+  <div class="container">
+    <div class="section-head" style="margin:0 auto 40px; text-align:center; max-width:600px;">
+      <span class="eyebrow">Formulir</span>
+      <h2>Formulir Pendaftaran Online</h2>
+      <p>Lengkapi data di bawah ini dengan benar. Panitia akan menghubungi Anda melalui nomor telepon yang terdaftar.</p>
+    </div>
+    <form class="form" style="max-width:680px; margin:0 auto;">
+      <div class="form__row form__grid">
+        <div>
+          <label for="nama">Nama Lengkap Calon Siswa</label>
+          <input type="text" id="nama" name="nama" placeholder="Sesuai akta kelahiran" required>
+        </div>
+        <div>
+          <label for="nisn">NISN</label>
+          <input type="text" id="nisn" name="nisn" placeholder="10 digit NISN" required>
+        </div>
+      </div>
+      <div class="form__row form__grid">
+        <div>
+          <label for="tempat-lahir">Tempat, Tanggal Lahir</label>
+          <input type="text" id="tempat-lahir" name="tempat-lahir" placeholder="Contoh: Sukaraja, 5 Mei 2013" required>
+        </div>
+        <div>
+          <label for="asal-sekolah">Asal Sekolah</label>
+          <input type="text" id="asal-sekolah" name="asal-sekolah" placeholder="Nama SD/MI asal" required>
+        </div>
+      </div>
+      <div class="form__row">
+        <label for="alamat">Alamat Lengkap</label>
+        <textarea id="alamat" name="alamat" rows="3" placeholder="Sesuai Kartu Keluarga" required></textarea>
+      </div>
+      <div class="form__row form__grid">
+        <div>
+          <label for="nama-ortu">Nama Orang Tua/Wali</label>
+          <input type="text" id="nama-ortu" name="nama-ortu" required>
+        </div>
+        <div>
+          <label for="telepon">Nomor Telepon/WhatsApp</label>
+          <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required>
+        </div>
+      </div>
+      <div class="form__row">
+        <label for="berkas">Unggah Berkas (KK, Akta, Ijazah — PDF/JPG)</label>
+        <input type="file" id="berkas" name="berkas" multiple>
+      </div>
+      <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">Kirim Pendaftaran</button>
+      <p style="font-size:0.8rem; color:var(--ink-soft); margin-top:14px; text-align:center;">
+        Catatan: formulir ini adalah contoh tampilan statis. Untuk pengiriman data yang berfungsi, hubungkan ke layanan formulir seperti Google Forms atau Formspree.
+      </p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="border-top:none; padding-top:0;">
+      <span>&copy; 2026 SMP Negeri Contoh. Seluruh hak cipta dilindungi.</span>
+      <a href="kontak.html" style="color:var(--gold);">Hubungi Kami →</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
